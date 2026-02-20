@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "user_id": "u001",
+      "user_name": "John Doe",
+      "email": "john@example.com"
+    },
+    {
+      "user_id": "u002",
+      "user_name": "Jane Smith",
+      "email": "jane@example.com"
+    }
+  ],
+  "accounts": [
+    {
+      "account_id": "acc001",
+      "user_id": "u001",
+      "type": "savings",
+      "balance": 4923.75,
+      "currency": "USD"
+    },
+    {
+      "account_id": "acc002",
+      "user_id": "u001",
+      "type": "checking",
+      "balance": 2340.25,
+      "currency": "USD"
+    },
+    {
+      "account_id": "acc003",
+      "user_id": "u002",
+      "type": "savings",
+      "balance": 9750.0,
+      "currency": "USD"
+    }
+  ],
+  "cards": [
+    {
+      "card_id": "card001",
+      "user_id": "u001",
+      "account_id": "acc001",
+      "last4": "4242",
+      "status": "active"
+    }
+  ],
+  "transactions": [
+    {
+      "tx_id": "tx0001",
+      "source": "acc001",
+      "target": "acc002",
+      "amount": 500,
+      "date": "2026-02-20"
+    }
+  ]
+}
